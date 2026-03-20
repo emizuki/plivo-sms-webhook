@@ -1,0 +1,11 @@
+name = "plivo-sms-webhook"
+main = "build/index.js"
+compatibility_date = "2026-03-20"
+
+[build]
+command = "cargo install -q \"worker-build@^0.7\" && worker-build --release"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "plivo-sms"
+database_id = "placeholder"

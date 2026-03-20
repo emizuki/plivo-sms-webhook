@@ -1,0 +1,23 @@
+[package]
+name = "plivo-sms-webhook"
+version = "0.1.0"
+edition = "2021"
+authors = ["emizuki <dative_filters.0c@icloud.com>"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+worker = { version = "0.7", features = ['d1'] }
+worker-macros = "0.7"
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.22"
+url = "2"
+subtle = "2"
+js-sys = "0.3"
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
